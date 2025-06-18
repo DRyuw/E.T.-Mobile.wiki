@@ -10,4 +10,7 @@ A produção de E.T. the Extra-Terrestrial foi marcada pela pressa e por uma sé
  A direção do jogo foi totalmente de Howard Scott Warshaw. Ele foi o único designer e programador do projeto. Embora Scott fosse um desenvolvedor talentoso, a limitação de tempo e a enorme pressão para entregar o jogo a tempo para as vendas de fim de ano foram obstáculos insuperáveis, fazendo com que o jogo final seja como conhecemos hoje que é o principal motivo para a empresa ter falido.
 
 - # Personagens:
- E.T. (o extraterrestre), Elliott o menino que encontra E.T. Cientista: Um dos antagonistas e Agente do FBI: Outro antagonista.
+ - E.T. (o extraterrestre),    
+ - Elliott o menino que encontra E.T.  
+ - Cientista: Um dos antagonistas   
+ - Agente do FBI: Outro antagonista.  
