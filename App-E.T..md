@@ -1,6 +1,0 @@
-![Home](https://github.com/user-attachments/assets/8c1eaaa6-4ddf-4671-bc06-9db765c29748)
-![Sinopse](https://github.com/user-attachments/assets/66632ea2-b807-4cae-8c89-098804af7e79)
-![Producao](https://github.com/user-attachments/assets/e2d57ee7-a156-4c3f-be84-46168383729d)
-![direcao](https://github.com/user-attachments/assets/d0f3f9ac-191c-4345-a179-6517bbf93bf2)
-![personagens](https://github.com/user-attachments/assets/38f30a55-eef5-4a02-8d6c-1168c60a2409)
-![Galeria](https://github.com/user-attachments/assets/6482c683-d817-46eb-9596-74571e465a8e)
